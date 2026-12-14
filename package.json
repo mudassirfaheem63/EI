@@ -1,0 +1,1 @@
+{"dependencies":{"ethers":"^6.17.0"},"description":"Assignment 13: EIP-3009 transfer with authorization — holder signs, relayer submits and pays gas","main":"eip3009.js","name":"13-eip3009-transfer-with-authorization","scripts":{"sign":"node --env-file=.env eip3009.js sign","submit":"node --env-file=.env eip3009.js submit"},"version":"1.0.0"}
